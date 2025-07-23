@@ -42,7 +42,12 @@ Otherwise the schema is as follows:
 ```
 
 `expression`: A math expression to calculate the value.  
-`type`: This can either be a tag, the id of an entity type, or a mod id
+`type`: This can either be a tag, the id of an entity type, or a mod id. If there are some overlap (e.g. one has an id, another has a tag that includes the id) between other config data then following precedence takes place:
+1. Id
+2. Tag
+3. Mod id
+
+So a config using tags can NEVER override an id one.
 
 Example applying to vanilla zombies:
 
