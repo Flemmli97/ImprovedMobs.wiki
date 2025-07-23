@@ -41,7 +41,7 @@ Otherwise the schema is as follows:
 }
 ```
 
-`expression`: A math expression to calculate the value.
+`expression`: A math expression to calculate the value.  
 `type`: This can either be a tag, the id of an entity type, or a mod id
 
 Example applying to vanilla zombies:
