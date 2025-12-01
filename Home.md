@@ -1,3 +1,3 @@
-Welcome to the ImprovedMobs wiki!
+# Moved!
 
-Currently the wiki is a WIP
+This wiki has now been moved to an external site under https://wiki.blazing-coop.net/improvedmobs/Improved%20Mobs
